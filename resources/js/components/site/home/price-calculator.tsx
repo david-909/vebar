@@ -212,7 +212,7 @@ export default function PriceCalculator() {
         <section id="ponuda" aria-labelledby="ponuda-h">
             <div className="wrap">
                 <SectionHeading
-                    number="04"
+                    number="05"
                     label="Cena"
                     id="ponuda-h"
                     title="Koliko bi koštao vaš sajt?"

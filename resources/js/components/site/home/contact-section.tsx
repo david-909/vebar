@@ -10,7 +10,7 @@ export default function ContactSection() {
         <section id="kontakt" aria-labelledby="kontakt-h">
             <div className="wrap">
                 <SectionHeading
-                    number="08"
+                    number="09"
                     label="Kontakt"
                     id="kontakt-h"
                     title="Javite se"

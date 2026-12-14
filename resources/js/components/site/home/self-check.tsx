@@ -79,7 +79,7 @@ export default function SelfCheck() {
         <section className="ruled" id="problem" aria-labelledby="problem-h">
             <div className="wrap">
                 <SectionHeading
-                    number="05"
+                    number="06"
                     label="Samoprovera"
                     id="problem-h"
                     title={

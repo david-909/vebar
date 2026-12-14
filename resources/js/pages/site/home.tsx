@@ -8,6 +8,7 @@ import PriceCalculator from '@/components/site/home/price-calculator';
 import Process from '@/components/site/home/process';
 import SelfCheck from '@/components/site/home/self-check';
 import Services from '@/components/site/home/services';
+import Work, { PROJECTS } from '@/components/site/home/work';
 import Seo from '@/components/site/seo';
 import { track } from '@/lib/analytics';
 import type { FaqItem, GuideCard, SitePageProps } from '@/types';
@@ -65,6 +66,27 @@ export default function Home({ seo, faq, guides, guideCount }: HomeProps) {
                                     Izračunajte cenu
                                 </a>
                             </div>
+                            <p className="hero-proof">
+                                Nedavno smo radili:{' '}
+                                {PROJECTS.map((project, index) => (
+                                    <span key={project.id}>
+                                        {index > 0 && (
+                                            <span
+                                                className="sep"
+                                                aria-hidden="true"
+                                            >
+                                                ·
+                                            </span>
+                                        )}
+                                        <a
+                                            href={`#${project.id}`}
+                                            className="ulink"
+                                        >
+                                            {project.domain}
+                                        </a>
+                                    </span>
+                                ))}
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -88,6 +110,7 @@ export default function Home({ seo, faq, guides, guideCount }: HomeProps) {
             </div>
 
             <Services />
+            <Work />
             <FreeAnalysis />
             <Process />
             <PriceCalculator />
