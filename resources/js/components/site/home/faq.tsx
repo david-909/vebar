@@ -8,7 +8,7 @@ type FaqProps = {
     number?: string | null;
 };
 
-export default function Faq({ items, number = '06' }: FaqProps) {
+export default function Faq({ items, number = '07' }: FaqProps) {
     return (
         <section className="tint ruled" id="faq" aria-labelledby="faq-h">
             <div className="wrap">

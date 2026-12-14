@@ -8,6 +8,7 @@ import { index as guidesIndex } from '@/routes/guides';
 
 const NAVIGATION = [
     { label: 'Usluge', href: '/#usluge' },
+    { label: 'Radovi', href: '/#radovi' },
     { label: 'Besplatna analiza', href: '/#predlog' },
     { label: 'Vodiči', href: guidesIndex.url() },
     { label: 'Cena', href: '/#ponuda' },

@@ -31,7 +31,7 @@ export default function GuidesTeaser({
         <section id="vodici" aria-labelledby="vodici-h">
             <div className="wrap">
                 <SectionHeading
-                    number="07"
+                    number="08"
                     label="Vodiči"
                     id="vodici-h"
                     title="Pre nego što bilo koga angažujete"

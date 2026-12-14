@@ -2739,6 +2739,119 @@
         color: #fff;
     }
 
+    /* ---------- homepage: work (Radovi) ---------- */
+    .work {
+        display: grid;
+        gap: clamp(72px, 9vw, 128px);
+    }
+    .work-i {
+        display: grid;
+        grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr);
+        gap: clamp(32px, 5vw, 72px);
+        align-items: center;
+    }
+    .work-i:nth-child(even) .work-shots {
+        order: 2;
+    }
+    .work-shots {
+        position: relative;
+        display: block;
+        padding: 0 clamp(36px, 6vw, 72px) clamp(36px, 5vw, 56px) 0;
+    }
+    .work-desk {
+        display: block;
+        overflow: hidden;
+        border: 1px solid var(--line-dark);
+        border-radius: 10px;
+        background: #1a1a1c;
+        box-shadow: 0 44px 80px -44px rgba(0, 0, 0, 0.7);
+        transition: transform 0.5s var(--ease);
+    }
+    .work-bar {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        height: 30px;
+        padding: 0 12px;
+        background: #1f1f22;
+        border-bottom: 1px solid var(--line-dark);
+    }
+    .work-bar i {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.22);
+    }
+    .work-bar span {
+        margin-left: 10px;
+        font-size: 0.72rem;
+        color: var(--magla);
+        letter-spacing: 0.02em;
+    }
+    .work-desk img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    .work-mob {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        width: clamp(110px, 24%, 190px);
+        height: auto;
+        aspect-ratio: 780 / 1360;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 16px;
+        border: 5px solid #000;
+        outline: 1px solid rgba(255, 255, 255, 0.2);
+        background: #fff;
+        box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.8);
+        transition: transform 0.5s var(--ease);
+    }
+    .work-shots:hover .work-desk {
+        transform: translateY(-4px);
+    }
+    .work-shots:hover .work-mob {
+        transform: translateY(-10px);
+    }
+    .work-txt .kicker {
+        margin-bottom: 14px;
+    }
+    .work-txt h3 {
+        font-size: clamp(1.75rem, 3vw, 2.5rem);
+        margin-bottom: 0.4em;
+    }
+    .work-desc {
+        color: var(--magla);
+        font-size: 0.98rem;
+        margin-bottom: 0;
+    }
+    .work-txt .ref-res {
+        margin-top: 24px;
+    }
+
+    /* ---------- hero: client proof ---------- */
+    .hero-proof {
+        margin: 22px 0 0;
+        padding-top: 16px;
+        border-top: 1px solid var(--line-dark);
+        font-size: 0.85rem;
+        color: var(--magla);
+    }
+    .hero-side .hero-proof {
+        font-size: 0.85rem;
+        margin-bottom: 0;
+    }
+    .hero-proof a {
+        color: #fff;
+        font-weight: 500;
+    }
+    .hero-proof .sep {
+        margin: 0 8px;
+        color: rgba(255, 255, 255, 0.35);
+    }
+
     /* ---------- process on a light ground ---------- */
     .steps.lt {
         border-top-color: var(--rule);
@@ -2810,8 +2923,15 @@
 @media (max-width: 1000px) {
     .lhero-grid,
     .ref,
-    .mnt {
+    .mnt,
+    .work-i {
         grid-template-columns: 1fr;
+    }
+    .work-i:nth-child(even) .work-shots {
+        order: 0;
+    }
+    .work-txt {
+        max-width: 600px;
     }
     .lhero h1 {
         max-width: 14ch;
